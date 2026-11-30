@@ -1,12 +1,12 @@
 {
-  "version": "3.9.571",
-  "sha256": "0a81f4f7ce1039535fff725863f23ad676c54e41711365ea20f006c1e48e539e",
+  "version": "3.9.572",
+  "sha256": "7c07ece17ab856d305ce8ebcb81dabeee067a46fc9355dbd9751956081755865",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Takvimde E-Trans yerine BTRANS yazılır. Çeyreklik VUK→IFRS: 2024/2025 muavin yıl etiketi farklı kayıtlıysa tarihlerine bakılarak bulunur.",
+  "notes": "Ofis Nabzı beyan takvimi: GİB'de verilen (Verildi/Gönderildi) beyanlar açık sayılmaz, tamamlanmış görünür.",
   "mandatory": false,
-  "sig": "xg4y0rh3KvITISIOaU8bB7/ymOORRCkJA30QMyCA92/AqRmlJn+XKLxQtUO4wJjfVsTcJClfylxe+cmPZ0JnAw=="
+  "sig": "w0Jmjw2n0pXM/ZhQBFSUKcSHu0jpoapIgQYa7yTf3sG3v+KkUzgbxA6mnViXPhG0S4p4Z8Dqd0Wz9P1NXXx/Ag=="
 }
