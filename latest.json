@@ -1,12 +1,12 @@
 {
-  "version": "3.9.569",
-  "sha256": "2720492e3a308b7a2498b87585bc62b015bac62b05d1f93f21185cea42d6f0ff",
+  "version": "3.9.570",
+  "sha256": "a50ddeee77581846260bd5b150a266148a4aaf6b192fae69407f0ef857167f80",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "e-Defter: Yevmiye Defteri (Y) paketinde GİB düğme göstermezse neden açıkça yazılır.",
+  "notes": "GİB robot: PDF/Excel kayıt klasörü bir kez seçilince kalıcı olarak hatırlanır, her sorguda tekrar sorulmaz.",
   "mandatory": false,
-  "sig": "irMRlJYjX1INc552nBnF8Rf7iMZePZzeIzRLnKaOJBg7V4HBlHCi+Lg0pI2JKRlctQ/BLh3ILjv2Li9brp3fDQ=="
+  "sig": "Z4GAsHbKHfaeDk68NVN/tUJOL1l4o7FNV3VQsh0+LjM7X4OkLFPg3u5GezmGyKGsDiy/xvWYteE7tHWCq71xAQ=="
 }
