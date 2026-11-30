@@ -1,12 +1,12 @@
 {
-  "version": "3.9.573",
-  "sha256": "0981369be3a1b12f5e88e20eb5ae33b659bad4f2fbebf1e60255b6aed1a653bb",
+  "version": "3.9.574",
+  "sha256": "9228d0731817614cd3f191c62979f0545d71f5e1c841f1e34ec79cabbd6cbe97",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "IFRS ekranı aşamalı: 1 Evraklar, 2 Tespitler, 3 İhtiyaçlar, 4 Analiz, 5 Düzeltmeler, 6 Kayıt, 7 Rapor. GAAP kayıt rehberleri en alta taşındı.",
+  "notes": "IFRS raporu: Formüllü Excel (Mizan · Muavin · Amortisman ayrı sayfalar). Mizan borç/alacak muavinden SUMIF formülüyle hesaplanır; amortisman tablosu formüllü.",
   "mandatory": false,
-  "sig": "bZ4tro2Knan6auLmqwu6tui78a2gA2zX1LHN/bFu0tdaVCpf1nwbLZ6VNb8zlFwIuiMepMZBxD2m/VRRSB1dCA=="
+  "sig": "xZLCe0CXwdhRuvrRGDFGNMO5wMeRIz4FqRqDrftcCuTsix1dIjXb12uPjkUmfKb7oqZc8cj03gQHXTL7UjbvAg=="
 }
