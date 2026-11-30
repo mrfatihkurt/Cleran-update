@@ -1,12 +1,12 @@
 {
-  "version": "3.9.570",
-  "sha256": "a50ddeee77581846260bd5b150a266148a4aaf6b192fae69407f0ef857167f80",
+  "version": "3.9.571",
+  "sha256": "0a81f4f7ce1039535fff725863f23ad676c54e41711365ea20f006c1e48e539e",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "GİB robot: PDF/Excel kayıt klasörü bir kez seçilince kalıcı olarak hatırlanır, her sorguda tekrar sorulmaz.",
+  "notes": "Takvimde E-Trans yerine BTRANS yazılır. Çeyreklik VUK→IFRS: 2024/2025 muavin yıl etiketi farklı kayıtlıysa tarihlerine bakılarak bulunur.",
   "mandatory": false,
-  "sig": "Z4GAsHbKHfaeDk68NVN/tUJOL1l4o7FNV3VQsh0+LjM7X4OkLFPg3u5GezmGyKGsDiy/xvWYteE7tHWCq71xAQ=="
+  "sig": "xg4y0rh3KvITISIOaU8bB7/ymOORRCkJA30QMyCA92/AqRmlJn+XKLxQtUO4wJjfVsTcJClfylxe+cmPZ0JnAw=="
 }
