@@ -1,12 +1,12 @@
 {
-  "version": "3.9.568",
-  "sha256": "627927222a98377f99824e40e88ff8b1c510ade212a0c9545fce99be0cde2b5c",
+  "version": "3.9.569",
+  "sha256": "2720492e3a308b7a2498b87585bc62b015bac62b05d1f93f21185cea42d6f0ff",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Kayıt tutma rehberi: US GAAP, HGB, FRS 102, PGC ve Swiss GAAP FER için ayrı açılır bölümler.",
+  "notes": "e-Defter: Yevmiye Defteri (Y) paketinde GİB düğme göstermezse neden açıkça yazılır.",
   "mandatory": false,
-  "sig": "tWJm1tmlcq9rAeVt3zyArHufueaYwnx4xFYMu60KlN8y7Sqry4i3+xn+qE5CQJLIb/00wP4AxW/cSLQEh/ugCQ=="
+  "sig": "irMRlJYjX1INc552nBnF8Rf7iMZePZzeIzRLnKaOJBg7V4HBlHCi+Lg0pI2JKRlctQ/BLh3ILjv2Li9brp3fDQ=="
 }
