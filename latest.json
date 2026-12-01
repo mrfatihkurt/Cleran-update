@@ -1,12 +1,12 @@
 {
-  "version": "3.9.579",
-  "sha256": "690c141941d62189845f68489869f7a837b19f0228026a7bc3311548dd6a5935",
+  "version": "3.9.580",
+  "sha256": "4bf07a985855ff7a92fef584c837fdfc49fa062da05d400e76d781c0f807cf35",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "US GAAP: Mizan sayfasına US GAAP bakiye sütunu (formülle) ve konu bazında kontrol listesi (kıdem, ertelenmiş vergi, Ar-Ge, enflasyon, kira, diğer)",
+  "notes": "US GAAP kontrol listesi genişletildi: hasılat, stoklar, karşılıklar, finansal araçlar, değer düşüklüğü, maddi/maddi olmayan varlıklar, borçlanma maliyetleri, yabancı para, hisse bazlı ödeme, özkaynak, birleşmeler, bağlı ortaklık, hata düzeltmesi, teşvik, bölümler, sunum vb. (toplam 24 konu)",
   "mandatory": false,
-  "sig": "0EsRCPFZQ9rnb+I9N2qOvk8N4SI91SweFTmH9IA3Rn9XkKhmg3cfkL2gzLHOi9u9VoyNQ2l88bp8gP1/uFRwDw=="
+  "sig": "X5rsR1Vajj/Ixd7Sog1vVP9Y8UcmwGnKPwphQY0VNb3SDUUs1REhQS0un9Z0omYm9UJPz5YEFyEuC1EGSeoCDA=="
 }
