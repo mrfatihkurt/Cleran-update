@@ -1,12 +1,12 @@
 {
-  "version": "3.9.586",
-  "sha256": "f3b5f4a31e6a69eb3c946bb4fae7e9d24996c5242bffc8a8ec7d8be0ca4d039a",
+  "version": "3.9.587",
+  "sha256": "32b0ae16b2b8e4c1367858654e2f300175b68033fa78d8b35e78243f096a639e",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Firma panosu: vadesi bu ay/son 30 gün içinde olan açık beyannameler gelir; her firma için e-Defter, KDV, muhtasar, damga, fatura, banka kontrol maddeleri işaretlenir (KDV/muhtasar/damga beyanname verilince otomatik); tamamlama yüzdesi.",
+  "notes": "Firma panosu: dönemin tüm beyannameleri listelenir (verilenler ✓ işaretli); muhtasar (MUHSGK) ve KDV kodları doğru eşleşir.",
   "mandatory": false,
-  "sig": "rYeOWUEJZ69mpAfy2E9V+IvopxFR4/UY/i1kKw+8KXTevayyhx1n9dPgy03+qPDFAVC8KszeR79Jt5P+sQK5Dw=="
+  "sig": "1MKEFt41FMRRoSv1ZYfULsRn+Ar85Hh0e3xgCrSBDVdUnmnRe4sdxQgRC+bKMg2D817MuW4T177W7801gukFBw=="
 }
