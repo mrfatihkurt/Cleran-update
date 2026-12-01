@@ -1,12 +1,12 @@
 {
-  "version": "3.9.578",
-  "sha256": "2603efa1bd91417021ad933c1fd82018ca1fd5ba97351d20170c2d3281290fcd",
+  "version": "3.9.579",
+  "sha256": "690c141941d62189845f68489869f7a837b19f0228026a7bc3311548dd6a5935",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Dashboard firma kartı: geciken yalnız son 30 gün içinde son günü geçen açık beyanlar; daha eski açıklar 'Eski açık' sütununda ayrı gösterilir.",
+  "notes": "US GAAP: Mizan sayfasına US GAAP bakiye sütunu (formülle) ve konu bazında kontrol listesi (kıdem, ertelenmiş vergi, Ar-Ge, enflasyon, kira, diğer)",
   "mandatory": false,
-  "sig": "dO/GkcBXKFGdzzpPb2qRmLFZH/C8wf7gQgvTJA9CTBProyeOd6+ePYN2PDxZDksRwj124CwLaxNXmPheH7hdAQ=="
+  "sig": "0EsRCPFZQ9rnb+I9N2qOvk8N4SI91SweFTmH9IA3Rn9XkKhmg3cfkL2gzLHOi9u9VoyNQ2l88bp8gP1/uFRwDw=="
 }
