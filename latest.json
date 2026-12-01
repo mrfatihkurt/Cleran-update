@@ -1,12 +1,12 @@
 {
-  "version": "3.9.589",
-  "sha256": "c17055f6f3429450e93440afd174d0c41cc4015e180ce6360dcb1ecea2cda3a7",
+  "version": "3.9.590",
+  "sha256": "9037af7770721d9c10cb64c4e9e0d2c19bf3843b5b3b841fad65117aa8071487",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "IFRS: önceki yıl kayıtlı sonucundan otomatik devir. Kümülatif düzeltmelerin (kıdem, TMS 40, TMS 21, TMS 38 263) kâr/zarar kısmı 570 geçmiş yıllara devredilir; devir kayıtları 'Önceki dönem devri' ile listelenir.",
+  "notes": "US GAAP: önceki dönem devir kayıtları (570) US GAAP sayfalarına girmez; devir yalnızca IFRS tarafında uygulanır.",
   "mandatory": false,
-  "sig": "s04Cf8tsFV4N2BhNawedccxxWvq0KKh0b6hoHWjP5R+HL7Gt4946hTEYCx8g5mxgvCceCSmU6fizZ7Vqcf6IAA=="
+  "sig": "+qCBdfDx2CttMVISLKzymlbGYf8OxC6G0TQ4q8z+BxJrkCP2ZHy58njMH5RuA89F5d724tAMMLwytofcJ6fNCQ=="
 }
