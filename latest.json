@@ -1,12 +1,12 @@
 {
-  "version": "3.9.577",
-  "sha256": "9c0f82500ddd3328708072cfa86dc15f99a74d49cfd819368dd3c83534fa1e33",
+  "version": "3.9.578",
+  "sha256": "2603efa1bd91417021ad933c1fd82018ca1fd5ba97351d20170c2d3281290fcd",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Dashboard: firma grubu bazında kalan beyanlar, geciken işler, yaklaşan son tarihler; sorumlu kişiye göre filtre. Grup bilgisi ofis verisi açıkken gelir.",
+  "notes": "Dashboard firma kartı: geciken yalnız son 30 gün içinde son günü geçen açık beyanlar; daha eski açıklar 'Eski açık' sütununda ayrı gösterilir.",
   "mandatory": false,
-  "sig": "1WY9YBhHmygx9/ZS3ikqk0Hg9YsIqgXY1WX3TfEzZyKzlSG/qENjARgyFLQXeQ+PPyqgObw6oaZQk9cjF6Y9Dg=="
+  "sig": "dO/GkcBXKFGdzzpPb2qRmLFZH/C8wf7gQgvTJA9CTBProyeOd6+ePYN2PDxZDksRwj124CwLaxNXmPheH7hdAQ=="
 }
