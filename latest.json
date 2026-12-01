@@ -1,12 +1,12 @@
 {
-  "version": "3.9.581",
-  "sha256": "cf32e70866bd32bb2bddbd7357a55f0aadf4d56c7657e44ba4fec0b854e4d27e",
+  "version": "3.9.582",
+  "sha256": "41caae92ecf85335da1733ad81d8dfb97530c498ce1c4ee46e7c28fb32506aa7",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Açılış hatası düzeltildi (office-clients-ipc.js: ch tanımsız hatası). Büro grup haritası kaydı yeniden düzenlendi.",
+  "notes": "Ofis panosu: firmalar sorumluya ya da gruba göre; kalan beyanlar tür ve tarihleriyle; firma adları kısa (iki kelime, çakışırsa uzar); grup ve sorumlu yönetici/beyanname editörü tarafından değiştirilebilir.",
   "mandatory": false,
-  "sig": "tHEpcsI0dfjiH2PuirzNyfEietwWTZUzRpcQuQcHm5eiBKUq0AdurdRjmO9Lza/nWK/Ea1ylnzhgGMiQYP7zAA=="
+  "sig": "KmLMrlrEjPgDr1fmCFmbsRGv9FC7fMK7SdX2FwwjetOI9ygxI4x47TKCxYxxkxR9yO4HUciyoMoi/q6JElyUDg=="
 }
