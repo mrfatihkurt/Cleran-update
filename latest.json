@@ -1,12 +1,12 @@
 {
-  "version": "3.9.596",
-  "sha256": "2df183449cf50c29ff7b5c00f2a91fd74bd6d245c4eb9b86e93009a3416b99c6",
+  "version": "3.9.597",
+  "sha256": "b760201a3613c654efdce356c144f322599fdb52304ad4ddb3e40bfb7cf6838d",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "ASC 830: dönem sonu kuru alış / satış / orta kurla duyarlılık tablosu (parasal net varlık USD farkı).",
+  "notes": "US GAAP: İçindekiler sayfası (aşamalar ve düzeltme fişlerinin mizan etkisi, koyu başlıklar); kur EVDS olmadan TCMB günlük kurlarından aylık ortalama.",
   "mandatory": false,
-  "sig": "NFQE+NZ6C1Q64P0DCh43kmYUE0bIp0J/sHgy24R4/etCfCPOgNOhQfWu4Um52q3J+ePna14EBfwaQhG/GxDBBA=="
+  "sig": "BkyyKz00mSFOlLR4Rz5etmvKHs1jH6HVRQzaPrRgaALGMaU2HmEpg2KF9Q7BA0SlA1wvuK+mitQSo7gOCzp0Ag=="
 }
