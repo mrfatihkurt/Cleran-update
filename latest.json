@@ -1,12 +1,12 @@
 {
-  "version": "3.9.590",
-  "sha256": "9037af7770721d9c10cb64c4e9e0d2c19bf3843b5b3b841fad65117aa8071487",
+  "version": "3.9.591",
+  "sha256": "3737fb58f364b21074b88d8d2da7ea4ad218cee953e098b8d39da976b360e38f",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "US GAAP: önceki dönem devir kayıtları (570) US GAAP sayfalarına girmez; devir yalnızca IFRS tarafında uygulanır.",
+  "notes": "US GAAP'a dahil/hariç: her düzeltme fişinde kutucuk; hariç tutulanlar yalnızca US GAAP raporundan çıkarılır.",
   "mandatory": false,
-  "sig": "+qCBdfDx2CttMVISLKzymlbGYf8OxC6G0TQ4q8z+BxJrkCP2ZHy58njMH5RuA89F5d724tAMMLwytofcJ6fNCQ=="
+  "sig": "EFFmw7txUJCZ5qJ5kE2IMq8Pi/vanEcHWy7Ul36iz/ow5mRY0TaCiOF1CIe20UJOI36UXrCHh9wfELp3nUGgAg=="
 }
