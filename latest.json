@@ -1,12 +1,12 @@
 {
-  "version": "3.9.605",
-  "sha256": "c69567d343e2c4a2605477223e050ce7fe8417391d04459fe3bb961e3e5b0ffa",
+  "version": "3.9.606",
+  "sha256": "64c534144b164bf8053cfa8b1a43ab78de8c78c294a570b9882e0f51d3fdb01d",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Muavin: Currency / Currency Amount döviz kolonları okunur; Amount Of TL borç olarak tanınır.",
+  "notes": "office-clients-ipc.js",
   "mandatory": false,
-  "sig": "VbwSJHiRzLbXiTnwGBakFCLRc7kH2h3FZUU8VgyIdbsTx5oBcfW78fX3WWIX2l33Nk016SbdpFFT9JV7XtpyCQ=="
+  "sig": "HqEohhRsSTAdewgtW2hW9Xgf04RPUo8nHphb60wDB2R/SCuflpGksPsDsvJrAAtZ/qt7037nK+ZC8qP7CAZkCA=="
 }
