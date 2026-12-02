@@ -1,12 +1,12 @@
 {
-  "version": "3.9.597",
-  "sha256": "b760201a3613c654efdce356c144f322599fdb52304ad4ddb3e40bfb7cf6838d",
+  "version": "3.9.598",
+  "sha256": "0c9fc42a3dea4a3ef0aac9a567d05202cddce4894a4e4066cbe98ad5120b3aab",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "US GAAP: İçindekiler sayfası (aşamalar ve düzeltme fişlerinin mizan etkisi, koyu başlıklar); kur EVDS olmadan TCMB günlük kurlarından aylık ortalama.",
+  "notes": "İçindekiler: konular yalnızca mizanda veya düzeltme fişlerinde karşılığı olanlar listelenir.",
   "mandatory": false,
-  "sig": "BkyyKz00mSFOlLR4Rz5etmvKHs1jH6HVRQzaPrRgaALGMaU2HmEpg2KF9Q7BA0SlA1wvuK+mitQSo7gOCzp0Ag=="
+  "sig": "Z++ne+GioOhg5Zkfaq0bbnstgZ2p36gtUxFXT3SDCJBsVwdtKv6N3TrHlu98QBd/Xp6EoZpu4p/7GnmS6O9zDQ=="
 }
