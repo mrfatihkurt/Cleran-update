@@ -1,12 +1,12 @@
 {
-  "version": "3.9.592",
-  "sha256": "7315a53ada41d9e1a1131656a5ec22498e46e5811c2c766d58c193f8dca0ea2f",
+  "version": "3.9.593",
+  "sha256": "4282ddda41bd39e3026da6d67eee836d6be79eaf63316fa38fb9e59ca47ffd6e",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "İlişkili taraf alt hesapları mizandan işaretlenir; sınıflama fişleri (131/231/331/431) otomatik önerilir ve US GAAP'a dahil kutucuğu ile çıkarılır.",
+  "notes": "VUK enflasyon düzeltme kayıtları US GAAP'ta ters çevrilir; her satırda US GAAP'a dahil kutucuğu ile çıkarılabilir.",
   "mandatory": false,
-  "sig": "G66Xq8v3nZmhH9/DDXKYqGkAi0u27+kWVJQG1exeR6B+QPno3a3RaDeC5plEtUqDI3v5Kjl8dgfXWUjQ5H7dAA=="
+  "sig": "iJgzeNrLFAZ11NVPBHjn+4XbyOHkSZlBnhKWP8a9k4/tFzXjHoy5ny3HTeJq66SuzNmYbEwUJt1O44WwFhL5AA=="
 }
