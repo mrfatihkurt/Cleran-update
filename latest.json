@@ -1,12 +1,12 @@
 {
-  "version": "3.9.600",
-  "sha256": "f9fcfc8999017afaf1526ed7e00f0b33e06ea397d0973ea20db72d5c68aa5ec6",
+  "version": "3.9.601",
+  "sha256": "7bd256a75d7e01166dc24a30e2aee2a20baf4084c80d0e9fdcf4bb5069b8c634",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Word raporu seçilen ülke standardına göre üretilir; düğme etiketi seçime göre değişir (US GAAP dışında US GAAP açıklama metni kullanılmaz).",
+  "notes": "TÜFE serisi TÜİK'in 2025=100 yeni serisine (TP.TUKFIY2025.GENEL) çevrildi; eski 2003=100 serisi Ocak 2026'da sona erdi.",
   "mandatory": false,
-  "sig": "K8K9+k3/QzU71oJ4/KZKiQrrBbSWV/cXzdXeqcGXz0cuapAOEGu/cRMu65fVF83yheQWyvYq6ZoMygNFtcPJDw=="
+  "sig": "elKD4t2QTdsOkNNWZdpHJTRHSf/zemQr+X/y1ktv9WuMeMXHOTefknxf8XlrV0nE4TCiZHitucEaINNHW/N8DQ=="
 }
