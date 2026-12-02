@@ -1,12 +1,12 @@
 {
-  "version": "3.9.599",
-  "sha256": "33f87efdc5445f2c5ddecd848cc3b0de634d5f41535012e5db0dad98cd1d170e",
+  "version": "3.9.600",
+  "sha256": "f9fcfc8999017afaf1526ed7e00f0b33e06ea397d0973ea20db72d5c68aa5ec6",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Kıdem bölümüne kullanılmamış izin karşılığı (gün × brüt / 30; kısa vadeli, iskontosuz).",
+  "notes": "Word raporu seçilen ülke standardına göre üretilir; düğme etiketi seçime göre değişir (US GAAP dışında US GAAP açıklama metni kullanılmaz).",
   "mandatory": false,
-  "sig": "XR/5un6iPg/0ZzG7p+xk44y2Jf2YoX+kqOs5EMS7kB2h/N4Y+3iGam+oN63TB+uWQq52iVEb4OKxKBej0/uqDw=="
+  "sig": "K8K9+k3/QzU71oJ4/KZKiQrrBbSWV/cXzdXeqcGXz0cuapAOEGu/cRMu65fVF83yheQWyvYq6ZoMygNFtcPJDw=="
 }
