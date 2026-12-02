@@ -1,12 +1,12 @@
 {
-  "version": "3.9.602",
-  "sha256": "fce1acbcb2bd85bb5e151a3cba4edb52dc0e50ce3912d171447383d2197b3935",
+  "version": "3.9.603",
+  "sha256": "f524137464180c2f8c414444fbd08501b1fbd9845d14bb21f08cea52772c2c7b",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Yıllık oran yayımlanmamışsa USD enflasyonu yıl başından son aya değişimle (Aralık → son ay) hesaplanır; kutuda etiketlenir.",
+  "notes": "Döviz ücret artışı oranı = TÜFE − döviz enflasyonu (dönem başı → dönem sonu); USD, EUR, GBP için.",
   "mandatory": false,
-  "sig": "O3tZC6uca/7ud8pcV6kdpZ92LbeUsHpih2uqavmPQ5r1gSmdb1ayqs0xRSoT9H3gjWJ3uohSfLGvX4uhwdHjBg=="
+  "sig": "CAy8xVJBZLnzUohZ51Ahr4bibAgvKuGCm2F/PYXWL8e2pojyXjepdAQMXpfqk8VFRJUosbU8zuH19gMShTfKBw=="
 }
