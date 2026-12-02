@@ -1,12 +1,12 @@
 {
-  "version": "3.9.595",
-  "sha256": "b2707b1b646fd17b73719fc8a318a7614ec2f62613a423ef24abfdb7188bd0e3",
+  "version": "3.9.596",
+  "sha256": "2df183449cf50c29ff7b5c00f2a91fd74bd6d245c4eb9b86e93009a3416b99c6",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "ASC 830 çalışma kâğıdına kur esası notu eklendi (TCMB döviz alış kuru).",
+  "notes": "ASC 830: dönem sonu kuru alış / satış / orta kurla duyarlılık tablosu (parasal net varlık USD farkı).",
   "mandatory": false,
-  "sig": "fg0kWgRzXb6bOS5O+hOrjfcenNIxXnmsFSxqHBGt3rMpnYKtc9Mo28xEbzGC1jy95EtgHpskVvm4JDpAa1JnAg=="
+  "sig": "NFQE+NZ6C1Q64P0DCh43kmYUE0bIp0J/sHgy24R4/etCfCPOgNOhQfWu4Um52q3J+ePna14EBfwaQhG/GxDBBA=="
 }
