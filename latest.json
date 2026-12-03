@@ -1,12 +1,12 @@
 {
-  "version": "3.9.611",
-  "sha256": "4f14f659e4b936f2b278883bdf8c7ae5aa32f1957e05e368b44ebe600f9e5c52",
+  "version": "3.9.612",
+  "sha256": "4a1c521dc089a1698d99d88ee37500acb7b8604d1ceafaff0689baa4cec2536c",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Dönem sonu kontrolü: 602 (diğer gelirler) satış sayılmaz; maliyet kaydı uyarısı yalnız 600 / 601 satışı olduğunda çıkar.",
+  "notes": "Veri yükleme kutusu yüklemeden sonra yenilenir, yüklenen dosyalara Sil eklendi; e-Defter kontrolünde firma seçimi üstte, dönem ve uzun seçimler düzgün hizalandı",
   "mandatory": false,
-  "sig": "IvQkn1to/d7aoEWsARjSFhFUOlUKqzeYrqRLkd2nfWgsmHW+EtYmTJuq2FZvlVU0Oa3tEd9WGK0TZLcH0Q9PCg=="
+  "sig": "+oVIrNv0gSvxAeWv1pIuL06GpE1g1mZflctE1FC7m6LLPHNoF8wrEfEuaqjYkbAo4AdSK3Qwh05S5UqGjT8wCQ=="
 }
