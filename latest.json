@@ -1,12 +1,12 @@
 {
-  "version": "3.9.614",
-  "sha256": "9b352d66664d1c376f73c9becd3a073d48e04dd5eaf4aa7d2869e019c13f310d",
+  "version": "3.9.615",
+  "sha256": "75002b1fc8b7efc23144674ea70ae91546b6260391114c771fddc63c5399ad71",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Mizan denklik kontrolü ana hesap toplamından yapılıyor (alt hesap farkı yanlış denk değil uyarısı vermiyor); kur değerlemesinde 15, 6 ve 7 hesapları hata sayılmıyor",
+  "notes": "Amortisman tablosu yüklemesinde HESAP KODU sütunu varlık kodu olarak okunuyor, Alış Tutarı maliyet olarak tanınıyor; başlıklarda satırlar atılmıyor",
   "mandatory": false,
-  "sig": "atIIB/+kgdQBZtjqGRIpphE/qiO0E+Xpl6cdZZ9iYAqCDv0AscQ40ddlqUQvo4cTpwzwuM5cX+WkTMgeo5q3Bg=="
+  "sig": "kKwKqM2CJYuZa+cpLjIQxrMDJrlVHDXsVLz7F8z4n47C9YfrdfjRNpZWhq2xr8Y377jEaHg7hnDrbMW2sgCSCQ=="
 }
