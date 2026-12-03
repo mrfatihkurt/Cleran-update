@@ -1,12 +1,12 @@
 {
-  "version": "3.9.608",
-  "sha256": "8183179cfb970837afd826dd35b00888d01fd77d95ede945910d50fe10f5385b",
+  "version": "3.9.609",
+  "sha256": "a2b9de383f4504e43eaeeb4c7743223e9b1dfa7556304e1a253fb98f00a30aea",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Dönem sonu barına Mizan, Muavin ve Amortisman yükle düğmeleri (Veri yükleme ile aynı içe aktarma; yüklenince seçenekler yenilenir).",
+  "notes": "renderer/eledger-control.js",
   "mandatory": false,
-  "sig": "XgJB4fESzdmZ+bO6/omXY5wHqPkedK4A12XBcZA3TL0ahrVFOk9zABGaZlmPILbx3sEsqNFHuS1MlZN6gHplCQ=="
+  "sig": "LwbvyJ5PMUm/IuAWOokKcymedlMeEHW7Gx9JpO1y6TnLB+MMFnNZtUvuorAmg0tyqY0kTErfr35Rv6u5NraSDQ=="
 }
