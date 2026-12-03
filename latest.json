@@ -1,12 +1,12 @@
 {
-  "version": "3.9.613",
-  "sha256": "2829abe82f5292e5d2b571f2b9c04ce45459782fd995537553b3eeb282a9c482",
+  "version": "3.9.614",
+  "sha256": "9b352d66664d1c376f73c9becd3a073d48e04dd5eaf4aa7d2869e019c13f310d",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Dönem seçimleri eski kompakt düzene döndü; uzun seçim metinleri alanın içinde kısalıyor",
+  "notes": "Mizan denklik kontrolü ana hesap toplamından yapılıyor (alt hesap farkı yanlış denk değil uyarısı vermiyor); kur değerlemesinde 15, 6 ve 7 hesapları hata sayılmıyor",
   "mandatory": false,
-  "sig": "kd6yCeFZabFCMrTvyWxaVIOrSfI4hz1/oHUt/VCbUA+NboiAmd3qOCCmOlrm3ykhLwn9RTE90Oyltcwe5JcLBA=="
+  "sig": "atIIB/+kgdQBZtjqGRIpphE/qiO0E+Xpl6cdZZ9iYAqCDv0AscQ40ddlqUQvo4cTpwzwuM5cX+WkTMgeo5q3Bg=="
 }
