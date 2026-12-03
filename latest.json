@@ -1,12 +1,12 @@
 {
-  "version": "3.9.612",
-  "sha256": "4a1c521dc089a1698d99d88ee37500acb7b8604d1ceafaff0689baa4cec2536c",
+  "version": "3.9.613",
+  "sha256": "2829abe82f5292e5d2b571f2b9c04ce45459782fd995537553b3eeb282a9c482",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Veri yükleme kutusu yüklemeden sonra yenilenir, yüklenen dosyalara Sil eklendi; e-Defter kontrolünde firma seçimi üstte, dönem ve uzun seçimler düzgün hizalandı",
+  "notes": "Dönem seçimleri eski kompakt düzene döndü; uzun seçim metinleri alanın içinde kısalıyor",
   "mandatory": false,
-  "sig": "+oVIrNv0gSvxAeWv1pIuL06GpE1g1mZflctE1FC7m6LLPHNoF8wrEfEuaqjYkbAo4AdSK3Qwh05S5UqGjT8wCQ=="
+  "sig": "kd6yCeFZabFCMrTvyWxaVIOrSfI4hz1/oHUt/VCbUA+NboiAmd3qOCCmOlrm3ykhLwn9RTE90Oyltcwe5JcLBA=="
 }
