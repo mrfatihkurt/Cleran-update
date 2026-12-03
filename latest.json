@@ -1,12 +1,12 @@
 {
-  "version": "3.9.610",
-  "sha256": "711a167862e30165bc2c9be98f2b516d4eacf7d63c5dd2fdc98a5d9f49804b26",
+  "version": "3.9.611",
+  "sha256": "4f14f659e4b936f2b278883bdf8c7ae5aa32f1957e05e368b44ebe600f9e5c52",
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/app_asar.part2"
   ],
-  "notes": "Tahsilat döviz açık kalemleri ve KDV eşleştirme; muavin Türkçe başlıkları; amortisman tablosu (Hammelmann, Ecopass); dönem sonu toplu yükleme (amortisman, blok muavin); dönem sonu ekranında Veri yükleme kartları (Mizan, Muavin, Amortisman).",
+  "notes": "Dönem sonu kontrolü: 602 (diğer gelirler) satış sayılmaz; maliyet kaydı uyarısı yalnız 600 / 601 satışı olduğunda çıkar.",
   "mandatory": false,
-  "sig": "5/bcGdeFnapIzbG8j9A/idsvHd+1QD5tBiViTgFu9yh6vzoPUdmaBRpL7cz33KvQkUrppbF8Bu2FC5s9wzNMCA=="
+  "sig": "IvQkn1to/d7aoEWsARjSFhFUOlUKqzeYrqRLkd2nfWgsmHW+EtYmTJuq2FZvlVU0Oa3tEd9WGK0TZLcH0Q9PCg=="
 }
