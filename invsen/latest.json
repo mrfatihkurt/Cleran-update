@@ -1,12 +1,12 @@
 {
-  "version": "3.0.1",
-  "sha256": "73c63a32e891b157501c566f8c7a963c4f1dcb1d8c9296a82aef9dfbfb55b681",
-  "size": 95781394,
+  "version": "3.0.2",
+  "sha256": "51f8c3c061222fa2854732a5237a2ceb4053acb846b2b6ef175e396b4167b1a0",
+  "size": 95721723,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Invosen logosu yenilendi: modern turkuaz-çivit-mor renkler; ekran şeritleri logoyla uyumlu.",
-  "date": "2026-12-17T17:25:10.330Z"
+  "notes": "Logo çok renkli olarak yenilendi (çivit, turkuaz, amber, pembe); ekran şeritleri de bu renklerde.",
+  "date": "2026-12-17T17:28:47.771Z"
 }
