@@ -1,12 +1,12 @@
 {
-  "version": "2.9.0",
-  "sha256": "aa66844e5dac594f6d6177f0914c1e52efb3e7a2cbfa5d79c7cb54b353de745e",
-  "size": 95550607,
+  "version": "3.0.0",
+  "sha256": "27f8b8fe06903bc474092d97c7fd2a9a0511a3be940e839c5217aa586b94bd03",
+  "size": 95667746,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Büro altında birden fazla şirket (şirket türü, e-Fatura / e-Arşiv serisi, son numara); müşteri adının altında ekleyen, başlangıç, bitiş.",
-  "date": "2026-12-17T16:25:56.484Z"
+  "notes": "Yeni marka: Invosen — yeni logo ve ikon (i + s + fatura + onay). Dosya adları, veritabanı ve güncelleme adresi aynı.",
+  "date": "2026-12-17T16:55:39.718Z"
 }
