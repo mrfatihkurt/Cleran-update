@@ -1,12 +1,12 @@
 {
-  "version": "3.0.2",
-  "sha256": "51f8c3c061222fa2854732a5237a2ceb4053acb846b2b6ef175e396b4167b1a0",
-  "size": 95721723,
+  "version": "3.1.0",
+  "sha256": "656ce2cf3e82af06c09041f26cfac24bdca9407009c134097e8e48d1c911a9d9",
+  "size": 95719779,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Logo çok renkli olarak yenilendi (çivit, turkuaz, amber, pembe); ekran şeritleri de bu renklerde.",
-  "date": "2026-12-17T17:28:47.771Z"
+  "notes": "Fatura bazında kesim: onaylanan fatura hemen uzmana düşer, uzman 'Kesildi' deyince Dashboard'a yansır; kesilene kadar her gün 'bugün kesilecekler' listesi.",
+  "date": "2026-12-17T18:51:07.124Z"
 }
