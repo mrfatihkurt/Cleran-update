@@ -1,12 +1,12 @@
 {
-  "version": "3.1.1",
-  "sha256": "1cba7b43b7e4d0bd38e1956ffa92b98527f9528308e5f79f862e992a1d73ae16",
-  "size": 95670730,
+  "version": "3.1.2",
+  "sha256": "016b1d4c05c8d28ba72ffb1887935bec823af5494380b758ace7a1e35d4771eb",
+  "size": 95673102,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Yeni parlak logo: kırmızı, mavi, yeşil, pembe fatura kağıtları ve 'is' monogramı.",
-  "date": "2026-12-17T18:56:12.534Z"
+  "notes": "Logoda 'is' yerine 'Invoice Sender' yazısı.",
+  "date": "2026-12-17T19:06:52.025Z"
 }
