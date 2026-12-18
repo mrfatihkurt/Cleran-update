@@ -1,12 +1,12 @@
 {
-  "version": "3.9.3",
-  "sha256": "fd9f3be79bc9a204747958af4eb50ed044f5392d5b8fa5fec9b4d4a2f8431e96",
-  "size": 95690315,
+  "version": "3.9.4",
+  "sha256": "33f522c9c8ed87e4694415cd643414b56ef2148cd703722fb5b3035ea2615adb",
+  "size": 95690564,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Güncelleme artık siyah komut penceresi açmadan yapılır: yeni sürüm arka planda bekler, Invsen.exe serbest kalınca yerine yazılır ve program açılır (10 dk'ya kadar OneDrive eşitlemesini bekler).",
-  "date": "2026-12-18T09:29:32.690Z"
+  "notes": "Veritabanı boşsa açık Invsen.db'nin tam yolu, boyutu ve son değişikliği gösterilir; OneDrive çakışma kopyaları uyarılır; 'Veritabanı klasörünü değiştir' bağlantısı. Sol altta veritabanı klasörü görünür.",
+  "date": "2026-12-18T09:36:51.950Z"
 }
