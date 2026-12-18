@@ -1,12 +1,12 @@
 {
-  "version": "3.6.0",
-  "sha256": "1d2b52a8493e175b231a4783388ebea08da20d83264f9d4572ee5bdaa455af0d",
-  "size": 95687263,
+  "version": "3.7.0",
+  "sha256": "0f234424bbc7126dfe31f4ebd0363d33e027a37005da60b2e53903d5259414b1",
+  "size": 95689361,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Müşteri Excel'i (Excel'e al / Toplu şablon): Para Birimi, Döviz Matrah, Kur, TL Matrah, KDV %, KDV Tutarı ve KDV Dahil Tutar kolonları; KDV ve KDV dahil KDV oranına göre formülle hesaplanır. Geri yüklemede döviz tutarları korunur; yalnızca KDV dahil tutar yazılırsa matrah KDV oranından hesaplanır.",
-  "date": "2026-12-18T07:14:47.489Z"
+  "notes": "Tablolarda başlık satırı aşağı inince sabit kalır (tüm sayfalar). Yeni sürüm varsa üstte yeşil 'Güncelle' butonu ve menüde 'Güncellemeleri denetle' — program kendini yerinde günceller. TCMB kuru birkaç saniyede gelir; ulaşılamazsa TCMB sitesi açılır. Uyarılar tıklayınca kapanır. Solda 'Ayrıntı': müşteri sayısı ile listedeki firma sayısının farkı nedenleriyle. Sabit faturası olmayan müşteride tutar listeden yazılabilir.",
+  "date": "2026-12-18T07:36:12.711Z"
 }
