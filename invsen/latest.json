@@ -1,12 +1,12 @@
 {
-  "version": "3.9.0",
-  "sha256": "92d60b3aa663d49fa5afe345eb0e7bbb57f1aac98d2248079fc61c966adefaaf",
-  "size": 95693418,
+  "version": "3.9.1",
+  "sha256": "c8c2f545108414f47ed438728bfe51b0c92d0f5256de1789a5d7b093875f8951",
+  "size": 95685013,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Sağa kaydırınca müşteri adı solda sabit kalır (Müşteriler ve Aylık Fatura Listesi). Kesen firma kısa adla görünür (ör. PKF SMMM, DGR Kurumsal; Ayarlar'da 'Kısa ad'). 'TCMB'den getir' kaldırıldı; kur elle yazılır, 'TCMB kurları ↗' siteyi açar. Kilitli exe'de güncelleme program kapanınca uygulanır.",
-  "date": "2026-12-18T07:50:27.599Z"
+  "notes": "Kur tarihi artık rahatça yazılır: yazarken kaydetmez, alandan çıkınca (yıl 4 hane ise) kaydeder.",
+  "date": "2026-12-18T07:58:00.758Z"
 }
