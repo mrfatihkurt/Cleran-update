@@ -1,12 +1,12 @@
 {
-  "version": "3.9.4",
-  "sha256": "33f522c9c8ed87e4694415cd643414b56ef2148cd703722fb5b3035ea2615adb",
-  "size": 95690564,
+  "version": "3.10.0",
+  "sha256": "a4bb51aceaa6d10a0ae38c1dd025d730415d6e24568462905224f436ec6183bb",
+  "size": 95691996,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Veritabanı boşsa açık Invsen.db'nin tam yolu, boyutu ve son değişikliği gösterilir; OneDrive çakışma kopyaları uyarılır; 'Veritabanı klasörünü değiştir' bağlantısı. Sol altta veritabanı klasörü görünür.",
-  "date": "2026-12-18T09:36:51.950Z"
+  "notes": "Menü sola alındı. Yeni: Mesajlar — yönetici ile uzman arasında özel mesajlaşma; konuşmayı yalnızca gönderen ve alıcı görür (diğer yönetici ve partner göremez), Kayıt Geçmişi ve SQL Görünüm'de görünmez. Okunmamış mesaj rozeti ve bildirim.",
+  "date": "2026-12-18T15:04:57.819Z"
 }
