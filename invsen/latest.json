@@ -1,12 +1,12 @@
 {
-  "version": "3.5.0",
-  "sha256": "7d7bb9315968bf56576aabf4fcbdf49d159631a010f2d431b051ea663035f1ca",
-  "size": 95687554,
+  "version": "3.6.0",
+  "sha256": "1d2b52a8493e175b231a4783388ebea08da20d83264f9d4572ee5bdaa455af0d",
+  "size": 95687263,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Döviz: aylık listenin üstünde o ayın USD / EUR kuru doğrudan yazılır (ya da TCMB'den getir); yazıp geçince döviz faturaların TL matrahı yeniden hesaplanır. Listede ayrı 'Döviz tutar', 'Kur' ve 'Matrah (TL)' kolonları; altta döviz toplamları. Müşterilerde 'TL karşılığı' kolonu.",
-  "date": "2026-12-18T07:09:27.896Z"
+  "notes": "Müşteri Excel'i (Excel'e al / Toplu şablon): Para Birimi, Döviz Matrah, Kur, TL Matrah, KDV %, KDV Tutarı ve KDV Dahil Tutar kolonları; KDV ve KDV dahil KDV oranına göre formülle hesaplanır. Geri yüklemede döviz tutarları korunur; yalnızca KDV dahil tutar yazılırsa matrah KDV oranından hesaplanır.",
+  "date": "2026-12-18T07:14:47.489Z"
 }
