@@ -1,12 +1,12 @@
 {
-  "version": "3.8.0",
-  "sha256": "1fe971f1b553e5dc3b8672a0629b4aea5a79e3f2a5d9ac140a3ee9a2a6b365b3",
-  "size": 95687970,
+  "version": "3.9.0",
+  "sha256": "92d60b3aa663d49fa5afe345eb0e7bbb57f1aac98d2248079fc61c966adefaaf",
+  "size": 95693418,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Program içi güncelleme düzeltildi: Invsen.exe OneDrive'da kilitliyse (EBUSY) yeni sürüm indirilip program kapanınca yerine yazılır ve yeniden açılır. Aynı anda birden fazla indirme engellendi.",
-  "date": "2026-12-18T07:46:19.558Z"
+  "notes": "Sağa kaydırınca müşteri adı solda sabit kalır (Müşteriler ve Aylık Fatura Listesi). Kesen firma kısa adla görünür (ör. PKF SMMM, DGR Kurumsal; Ayarlar'da 'Kısa ad'). 'TCMB'den getir' kaldırıldı; kur elle yazılır, 'TCMB kurları ↗' siteyi açar. Kilitli exe'de güncelleme program kapanınca uygulanır.",
+  "date": "2026-12-18T07:50:27.599Z"
 }
