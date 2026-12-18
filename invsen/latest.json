@@ -1,12 +1,12 @@
 {
-  "version": "3.3.0",
-  "sha256": "3d5a12a3b067b5789629f56de8ecac1c646bfd1f6407a40665bf37900e05ecee",
-  "size": 95685694,
+  "version": "3.4.0",
+  "sha256": "0bb981803cdce9801a38c52da9243005aeba2ff84f422dd0ea65090c8ec96570",
+  "size": 95683845,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Sözleşme uzat / yenile: tek tek (↻ Uzat) ya da seçilenlere toplu; yeni bitiş ve yeni tutar (% artış) girilir, yeni bitişe kadar her ay listeye gelir. Müşteriler: 'Fatura' anahtarı — fatura düzenlenmiyor işaretlenen siz açana kadar aylık listeye ve kesilecekler'e gelmez.",
-  "date": "2026-12-18T06:08:07.091Z"
+  "notes": "Fatura dönemi: müşteriler listesinde Aylık / 3 aylık / 6 aylık / Yıllık ve kesim ayı seçilir. Aylık dışındakiler yalnızca kesim ayında aylık listeye gelir, tutar dönem toplamıdır (açıklama ör. 01-03/2027). Toplu Excel'de 'Fatura Dönemi' ve 'Kesim Ayı' kolonları.",
+  "date": "2026-12-18T06:23:55.198Z"
 }
