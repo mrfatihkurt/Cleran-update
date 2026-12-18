@@ -1,12 +1,12 @@
 {
-  "version": "3.9.2",
-  "sha256": "e1f960b5b9494ca91c244ac9010dd2d34d4f6e011fdcb1b06ed59b6ccbf90df8",
-  "size": 95694026,
+  "version": "3.9.3",
+  "sha256": "fd9f3be79bc9a204747958af4eb50ed044f5392d5b8fa5fec9b4d4a2f8431e96",
+  "size": 95690315,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Yeni bilgisayarda bağlantı: OneDrive klasörü artık önerilen seçenek; exe alt klasörden açılsa da üst klasörlerdeki Invsen.db otomatik bulunur. Microsoft 365 'invalid_client' hatası Türkçe açıklanır ve tek tıkla OneDrive klasörüne geçilir. Invsen.db olmayan klasör seçilince uyarır.",
-  "date": "2026-12-18T09:20:29.075Z"
+  "notes": "Güncelleme artık siyah komut penceresi açmadan yapılır: yeni sürüm arka planda bekler, Invsen.exe serbest kalınca yerine yazılır ve program açılır (10 dk'ya kadar OneDrive eşitlemesini bekler).",
+  "date": "2026-12-18T09:29:32.690Z"
 }
