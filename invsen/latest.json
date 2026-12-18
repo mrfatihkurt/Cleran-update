@@ -1,12 +1,12 @@
 {
-  "version": "3.2.0",
-  "sha256": "e89b421dc585f591763f3039f906505b14ec7d672818ab54df230f4fac36e6c2",
-  "size": 95680188,
+  "version": "3.3.0",
+  "sha256": "3d5a12a3b067b5789629f56de8ecac1c646bfd1f6407a40665bf37900e05ecee",
+  "size": 95685694,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Müşteriler: seçilenleri toplu sil; 'Aylık KDV hariç' başlığı. Toplu Excel: sözleşme başlangıç/bitiş tarihleri, fatura türü ve tutar her başlık biçiminde okunur; kesen firma tanımlı değilse de sabit faturalar aktarılır (şirket eklenince otomatik atanır). Vergi levhası toplu yüklemede eşleşme iyileşti, eksik belgeden düşer. Kayıtlar tuşa basmadan otomatik veritabanına yazılır. Üst menü düzeltildi. Ayarlar: + Şirket ekle.",
-  "date": "2026-12-18T05:54:29.732Z"
+  "notes": "Sözleşme uzat / yenile: tek tek (↻ Uzat) ya da seçilenlere toplu; yeni bitiş ve yeni tutar (% artış) girilir, yeni bitişe kadar her ay listeye gelir. Müşteriler: 'Fatura' anahtarı — fatura düzenlenmiyor işaretlenen siz açana kadar aylık listeye ve kesilecekler'e gelmez.",
+  "date": "2026-12-18T06:08:07.091Z"
 }
