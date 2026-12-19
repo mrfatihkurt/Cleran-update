@@ -1,12 +1,12 @@
 {
-  "version": "3.11.0",
-  "sha256": "13aa04339ab22ec0c3b8bbcfb2e6c6cae6867cd80dd29e4310b238c9a040558b",
-  "size": 95697023,
+  "version": "3.11.1",
+  "sha256": "7741a80096d694c8f5c0d8c375b424ea94e7e1f015791ea7cf735a8227e52aee",
+  "size": 95698218,
   "parts": [
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part0",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part1",
     "https://raw.githubusercontent.com/mrfatihkurt/Cleran-update/main/invsen/Invsen.exe.part2"
   ],
-  "notes": "Faturalar: Aylık listede 'Faturalar' görünümü (fatura no ile tek tek, taslak PDF, ödendi), müşteri bazında 'Faturalar' listesi ve toplu/tek ödendi işaretleme. Yeni fatura kaydedince taslak PDF. Güncellemeler artık otomatik indirilir. Menü butonu solda, tablolarda üstte de yana kaydırma çubuğu, uzun unvanlar ekranda kısaltılır (Excel'de tam). Vergi levhası: unvan sonundaki 'NO' temizlendi, okunamayan dosya da müşteri seçilerek eklenebilir, sonunda levhası eksik müşteri listesi.",
-  "date": "2026-12-18T19:53:53.512Z"
+  "notes": "Mesajlar: artık tüm aktif kullanıcılar birbirine birebir mesaj gönderebilir; her konuşmayı yalnızca iki taraf görür.",
+  "date": "2026-12-19T15:27:15.794Z"
 }
